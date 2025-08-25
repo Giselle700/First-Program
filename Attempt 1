@@ -1,0 +1,2 @@
+color = input(“whats your favorite color?”)
+print(“You should dye your hair ” + color + “.”)
